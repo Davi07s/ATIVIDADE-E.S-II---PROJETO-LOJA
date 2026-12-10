@@ -21,7 +21,7 @@ Os testes foram desenvolvidos considerando os requisitos definidos no enunciado,
 O relatório completo, contendo os casos de teste,
 resultados e análise das divergências, está disponível abaixo:
 
-[📄 Visualizar relatório em PDF]([Projeto_Loja_testes.pdf](docs/Projeto_Loja_testes.pdf))
+[📄 Visualizar relatório em PDF](docs/Projeto_Loja_testes.pdf)
 
 ## Estrutura do projeto
 

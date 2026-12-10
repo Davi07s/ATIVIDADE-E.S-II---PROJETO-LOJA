@@ -16,6 +16,13 @@ Os testes foram desenvolvidos considerando os requisitos definidos no enunciado,
 - JaCoCo
 - IntelliJ IDEA
 
+## Relatório da atividade
+
+O relatório completo, contendo os casos de teste,
+resultados e análise das divergências, está disponível abaixo:
+
+[📄 Visualizar relatório em PDF]([Projeto_Loja_testes.pdf](docs/Projeto_Loja_testes.pdf))
+
 ## Estrutura do projeto
 
 ```text
@@ -176,6 +183,8 @@ A atividade demonstra a importância dos testes automatizados na verificação d
 A utilização de classes de equivalência, valores-limite, testes parametrizados e tabelas de decisão permitiu identificar divergências na implementação original.
 
 Também evidencia que **atingir 100% de cobertura de código não garante, necessariamente, que o sistema esteja correto**. A cobertura indica quais partes do código foram executadas pelos testes, mas não assegura que todos os resultados produzidos estejam de acordo com os requisitos.
+
+
 
 ---
 
